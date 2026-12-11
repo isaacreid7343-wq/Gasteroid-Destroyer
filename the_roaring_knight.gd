@@ -26,7 +26,7 @@ func _process(delta: float) -> void:
 			get_parent().get_parent().get_parent().get_child(0).get_child(0).boomSound()
 			get_child(0).play()
 			get_child(0).get_child(0).start()
-			get_child(0).volume_db = -80.0
+			#get_child(0).volume_db = -80.0
 			audioPlayed = 1
 
 func _on_audio_timer_timeout() -> void:

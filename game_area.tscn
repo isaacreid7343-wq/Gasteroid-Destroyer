@@ -127,7 +127,6 @@ script = ExtResource("8_hfa6h")
 
 [node name="BoomSound" type="AudioStreamPlayer" parent="Background" unique_id=265142372]
 stream = ExtResource("11_twers")
-volume_db = -80.0
 
 [node name="Player" type="Node2D" parent="." unique_id=1148990179]
 position = Vector2(211, 300)
@@ -155,7 +154,6 @@ position = Vector2(574, 322)
 
 [node name="SpamtonNeoSong" type="AudioStreamPlayer" parent="." unique_id=2093736267]
 stream = ExtResource("15_4ifhc")
-volume_db = -80.0
 autoplay = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1729807485]

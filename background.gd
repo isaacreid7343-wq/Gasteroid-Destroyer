@@ -10,7 +10,7 @@ func _process(delta: float) -> void:
 		stretches += 1
 		position.x = 1553
 		print(stretches)
-		if stretches >= 3 && get_parent().points >= 3000:
+		if stretches >= 0 && get_parent().points >= 0:
 			get_parent().bossBattle()
 
 func boomSound():
